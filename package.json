@@ -29,7 +29,7 @@
   "dependencies": {
     "@toruslabs/http-helpers": "^3.2.0",
     "@toruslabs/openlogin-utils": "^2.1.0",
-    "@toruslabs/tss-client": "^0.0.2",
+    "@toruslabs/tss-client": "^3.2.0",
     "@toruslabs/tss-lib": "^0.0.2",
     "bn.js": "^5.2.1",
     "elliptic": "^6.5.4",
@@ -39,7 +39,7 @@
     "@toruslabs/eslint-config-typescript": "1.1.2",
     "@types/node": "^16",
     "@types/elliptic": "^6.4.14",
-    "@toruslabs/torus-scripts": "^1.2.2",
+    "@toruslabs/torus-scripts": "^7.1.6",
     "@types/bn.js": "^5.1.1",
     "@typescript-eslint/eslint-plugin": "^5.38.0",
     "@typescript-eslint/parser": "^5.38.0",
